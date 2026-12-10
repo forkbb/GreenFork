@@ -352,12 +352,12 @@
 }
 
 #forka .f-editforums-form .f-btns,
-#forka .f-editforum-form .f-btns{
+#forka .f-editforum-form .f-btns {
   justify-content: flex-end;
 }
 
-#forka .f-editforums-form .f-fbtn[data-name="new"],
-#forka .f-editforum-form .f-fbtn[name="reset"] {
+#forka .f-editforums-form .f-fbtn-new,
+#forka .f-editforum-form .f-fbtn-reset {
   width: auto;
 }
 
@@ -792,8 +792,8 @@
   justify-content: flex-end;
 }
 
-#forka .f-bbcode-form .f-fbtn[data-name="new"],
-#forka .f-editbbcode-form .f-fbtn[data-name="reset"],
+#forka .f-bbcode-form .f-fbtn-new,
+#forka .f-editbbcode-form .f-fbtn-reset,
 #forka .f-deletebbcode-form .f-fbtn {
   width: auto;
 }
@@ -1140,6 +1140,22 @@
 
 #forka .f-field-provider.f-field-allow .f-flblch {
   height: 2rem;
+}
+
+/****************************************/
+/* Админка/Почтовые отправители         */
+/****************************************/
+#forka .f-mail-senders-form .f-btns {
+  justify-content: flex-end;
+}
+
+#forka .f-mail-sender-form .f-btns {
+  flex-wrap: nowrap;
+}
+
+#forka .f-mail-senders-form .f-fbtn-new,
+#forka .f-mail-sender-form .f-fbtn-delete {
+  width: auto;
 }
 
 /****************************************/
