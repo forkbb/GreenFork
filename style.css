@@ -392,6 +392,8 @@ body,
 }
 
 #fork a:focus-visible,
+#fork summary:focus-visible,
+#fork button:focus-visible,
 #fork .f-btn:focus-visible {
   outline: 0.25rem solid var(--c-focus-v);
   text-decoration: none;
